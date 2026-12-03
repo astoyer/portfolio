@@ -17,11 +17,11 @@ The problem I am addressing is to construct a lightweight pedestrian bridge acro
 ## Structural Analysis
 The document below contains the free-body-diagrams, material selection, design iteration comparison's, member force calculations, deflection analysis, self-weight calculation, the mass calculation, and Engineering Recommendations 
 
-[View Structural Analysis]({{ site.baseurl }}/assets/Alex-Stoyer-ENGRD-2020.pdf)
+[View Structural Analysis](/portfolio/assets/Alex-Stoyer-ENGRD-2020.pdf)
 
 ## CAD Model
-[View CAD Model]({{ site.baseurl }}/assets/Drawing-1.pdf)
+[View CAD Model](portfolio/assets/Drawing-1.pdf)
 
 ## Final Design Drawing
-[View Final Design Drawing]({{ site.baseurl }}/assets/Final-Design-Drawing.pdf)
+[View Final Design Drawing](portfolio/assets/Final-Design-Drawing.pdf)
 
