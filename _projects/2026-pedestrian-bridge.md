@@ -23,5 +23,5 @@ The document below contains the free-body-diagrams, material selection, design i
 [View CAD Model](https://astoyer.github.io/portfolio/assets/Drawing-1.pdf)
 
 ## Final Design Drawing
-[View Final Design Drawing](/https://astoyer.github.ioportfolio/assets/Final-Design-Drawing.pdf)
+[View Final Design Drawing](https://astoyer.github.io/portfolio/assets/Final-Design-Drawing.pdf)
 
