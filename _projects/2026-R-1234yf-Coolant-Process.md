@@ -12,7 +12,7 @@ imagealt: CAD design of the lightweight truss with dimensions and material choic
 ## Executive Summary
 This automotive air-conditioning system is a conventional vapor-compression refrigeration cycle consisting of a compressor, condenser, expansion valve, and evaporator.
 The refrigerants (R-1234yf and R-134a) follow the sequence: 1 --> 2 --> 3 --> 4 --> 1
-![Refrigeration Cycle](https://astoyer.github.io/portfolio/assets/
+![Refrigeration Cycle](https://astoyer.github.io/portfolio/assets/Refrigeration-Cycle.jpeg)
 ## Structural Analysis
 The document below contains the free-body-diagrams, material selection, design iteration comparison's, member force calculations, deflection analysis, self-weight calculation, the mass calculation, and Engineering Recommendations 
 
