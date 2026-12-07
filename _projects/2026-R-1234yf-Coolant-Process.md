@@ -13,6 +13,8 @@ imagealt: CAD design of the lightweight truss with dimensions and material choic
 This automotive air-conditioning system is a conventional vapor-compression refrigeration cycle consisting of a compressor, condenser, expansion valve, and evaporator.
 The refrigerants (R-1234yf and R-134a) follow the sequence: 1 --> 2 --> 3 --> 4 --> 1
 ![Refrigeration Cycle](https://astoyer.github.io/portfolio/assets/Refrigeration-Cycle.jpeg)
+The following requirements apply to the original R-134a system and the replacement R-1234yf system
+![Refrigeration Cycle](https://astoyer.github.io/portfolio/assets/Cycle-Requirements.jpeg)
 I am using the following assumptions:
 1. This is a steady state operation
 2. There are negligible pressure losses in the evaporator, condenser, and connecting lines.
