@@ -38,10 +38,7 @@ I am a sophomore Civil Engineer at Cornell University. I am looking forward to f
 ---
 
 ## Work Experience
-- **Company name, Intern**  
-  Month, Year to Month, Year  
-  - What you worked on  
-  - What came of it  
+- Reference resume.
 
 ---
 
