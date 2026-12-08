@@ -25,3 +25,6 @@ The document below contains the free-body-diagrams, material selection, design i
 ## Final Design Drawing
 [View Final Design Drawing](https://astoyer.github.io/portfolio/assets/Final-Design-Drawing.pdf)
 
+## AI Statement
+[View AI Statement](https://astoyer.github.io/portfolio/assets/AI-statement.pdf)
+
