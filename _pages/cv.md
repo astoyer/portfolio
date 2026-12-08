@@ -11,14 +11,14 @@ permalink: /cv/
 ---
 
 ## Objective
-One or two sentences: what you are studying, and what you are looking for next.
+I am a sophomore Civil Engineer at Cornell University. I am looking forward to further my knowledge in this sector of engineering and possibly moving on to a career in construction managment.
 
 ---
 
 ## Education
 - **Cornell University**  
-  *Bachelor of Science in Mechanical and Aerospace Engineering*  
-  Graduation: Month, Year
+  *Bachelor of Science in Civil Engineering*  
+  Graduation: May, 2029
 
 ---
 
@@ -51,7 +51,7 @@ One or two sentences: what you are studying, and what you are looking for next.
 ---
 
 ## Extracurricular Activities
-- Member of a club or project team  
+- Division 1 Athlete -- Cornell University, Baseball   
 
 ---
 
