@@ -47,7 +47,7 @@ The document below contains all calculations and analysis for this comparison ta
 
 ## Engineering Discussion
 
-Changing refrigerant may require changes to the compressor and expansion valve even when the cooling capacity and evaporator temperature are unchanged because R-1234yf has different thermodynamic properties when compared to R-134a (the original coolant). Shown by my calculations, the refrigeration effect decreases by 25.178% while needing an increase of 33.651% of refrigerant mass just to maintain the same capacity of cooling. Due to this, there must be a compressor displacement increase of 14.52%. Also, due to the increased mass flow rate, the expansion valve may need to be resized. Due to all of these reasons, changing the refrigerant may cause the changes to the compressor and expansion valve. 
+Changing refrigerant may require changes to the compressor and expansion valve even when the cooling capacity and evaporator temperature are unchanged because R-1234yf has different thermodynamic properties when compared to R-134a (the original refrigerant). Shown by my calculations, the refrigeration effect decreases by 25.178% while needing an increase of 33.651% of refrigerant mass just to maintain the same capacity of cooling. Due to this, there must be a compressor volumetric displacement increase of 14.52%. Also, due to the increased mass flow rate, the expansion valve may need to be resized. Due to all of these reasons, changing the refrigerant may cause the changes to the compressor and expansion valve. 
 
 ## Property Tables Used
 
