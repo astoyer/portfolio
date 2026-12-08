@@ -5,7 +5,7 @@ description: The analysis comparing the efficiency and performance of an automot
 technologies:
   - thermodynamic analysis
 featured: true
-image: /assets/images/Refrigeration-Cycle.jpeg
+image: /assets/Refrigeration-Cycle.jpeg
 imagealt: Image of the R-1234yf refrigeration cycle
 ---
 
