@@ -5,8 +5,8 @@ description: The analysis comparing the efficiency and performance of an automot
 technologies:
   - thermodynamic analysis
 featured: true
-image: /assets/images/bridge-design.jpg
-imagealt: CAD design of the lightweight truss with dimensions and material choice.
+image: /assets/images/Refrigeration-Cycle.jpeg
+imagealt: Image of the R-1234yf refrigeration cycle
 ---
 
 ## Executive Summary and Assumptions 
@@ -23,13 +23,23 @@ I am using the following assumptions:
 5. Compressor isentropic efficiency is 75% for both refrigerants
 6. The changes in kinetic and potential energy are negligible
 
-## Structural Analysis
-The document below contains the free-body-diagrams, material selection, design iteration comparison's, member force calculations, deflection analysis, self-weight calculation, the mass calculation, and Engineering Recommendations 
+## Operating Pressures Calculations
+The following analysis below determines the condenser and evaporator pressures of R-1234yf and shows the pressure ratio to compare to that of R-134a
 
-[View Structural Analysis](https://astoyer.github.io/portfolio/assets/Alex-Stoyer-ENGRD-2020.pdf)
+[View Operating Pressures Calculations](https://astoyer.github.io/portfolio/assets/Operating-Pressures.pdf)
 
-## CAD Model
-[View CAD Model](https://astoyer.github.io/portfolio/assets/Drawing-1.pdf)
+## Thermodynamic States
+The following analysis contains and establishes all of the state property calculations of the R-1234yf refrigeration cycle needed for the important properties of this cycle. These include pressure, temperature, specific enthalpy, entropy, specific volume, and mixture quality. 
+
+[View Thermodynamic State Property Calculations](https://astoyer.github.io/portfolio/assets/Thermodynamic-States.pdf)
 
 ## Final Comparison Table
+
 ![View Final Comparison Table](https://astoyer.github.io/portfolio/assets/Comparison-Table.jpeg)
+
+Changing refrigerant may require changes to the compressor and expansion valve even when the cooling capacity and evaporator temperature are unchanged because R-1234yf has different thermodynamic properties when compared to R-134a (the original coolant). Shown by my calculations, the refrigeration effect decreases by 25.178% while needing an increase of 33.651% of refrigerant mass just to maintain the same capacity of cooling. Due to this, there must be a compressor displacement increase of 14.52%. Also, due to the increased mass flow rate, the expansion valve may need to be resized. Due to all of these reasons, changing the refrigerant may cause the changes to the compressor and expansion valve. 
+
+The document below contains all calculations and analysis for this comparison table.
+
+[View Comparison Analysis](https://astoyer.github.io/portfolio/assets/R-1234yf-System-Performance-Calculations.pdf)
+
