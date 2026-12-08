@@ -31,5 +31,5 @@ The document below contains the free-body-diagrams, material selection, design i
 ## CAD Model
 [View CAD Model](https://astoyer.github.io/portfolio/assets/Drawing-1.pdf)
 
-## Final Design Drawing
-[View Final Design Drawing](https://astoyer.github.io/portfolio/assets/Final-Design-Drawing.pdf)
+## Final Comparison Table
+![View Final Comparison Table](https://astoyer.github.io/portfolio/assets/Comparison-Table.jpeg)
