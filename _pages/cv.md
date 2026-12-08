@@ -24,8 +24,8 @@ I am a sophomore Civil Engineer at Cornell University. I am looking forward to f
 
 ## Skills
 - **Software:** Autodesk Fusion 360, SolidWorks, ANSYS  
-- **Programming:** Python, MATLAB  
-- **Tools:** 3D Printing, Laser Cutting  
+- **Programming:** Python, CAD  
+- **Tools:** Word, Powerpoint, Concrete Work  
 
 ---
 
