@@ -12,9 +12,13 @@ imagealt: Image of the R-1234yf refrigeration cycle
 ## Executive Summary and Assumptions 
 This automotive air-conditioning system is a conventional vapor-compression refrigeration cycle consisting of a compressor, condenser, expansion valve, and evaporator.
 The refrigerants (R-1234yf and R-134a) follow the sequence: 1 --> 2 --> 3 --> 4 --> 1
+
 ![Refrigeration Cycle](https://astoyer.github.io/portfolio/assets/Refrigeration-Cycle.jpeg)
+
 The following requirements apply to the original R-134a system and the replacement R-1234yf system
+
 ![Refrigeration Cycle](https://astoyer.github.io/portfolio/assets/Cycle-Requirements.jpeg)
+
 I am using the following assumptions:
 1. This is a steady state operation
 2. There are negligible pressure losses in the evaporator, condenser, and connecting lines.
@@ -37,9 +41,11 @@ The following analysis contains and establishes all of the state property calcul
 
 ![View Final Comparison Table](https://astoyer.github.io/portfolio/assets/Comparison-Table.jpeg)
 
-Changing refrigerant may require changes to the compressor and expansion valve even when the cooling capacity and evaporator temperature are unchanged because R-1234yf has different thermodynamic properties when compared to R-134a (the original coolant). Shown by my calculations, the refrigeration effect decreases by 25.178% while needing an increase of 33.651% of refrigerant mass just to maintain the same capacity of cooling. Due to this, there must be a compressor displacement increase of 14.52%. Also, due to the increased mass flow rate, the expansion valve may need to be resized. Due to all of these reasons, changing the refrigerant may cause the changes to the compressor and expansion valve. 
-
 The document below contains all calculations and analysis for this comparison table.
 
 [View Comparison Analysis](https://astoyer.github.io/portfolio/assets/R-1234yf-System-Performance-Calculations.pdf)
+
+## Engineering Discussion
+
+Changing refrigerant may require changes to the compressor and expansion valve even when the cooling capacity and evaporator temperature are unchanged because R-1234yf has different thermodynamic properties when compared to R-134a (the original coolant). Shown by my calculations, the refrigeration effect decreases by 25.178% while needing an increase of 33.651% of refrigerant mass just to maintain the same capacity of cooling. Due to this, there must be a compressor displacement increase of 14.52%. Also, due to the increased mass flow rate, the expansion valve may need to be resized. Due to all of these reasons, changing the refrigerant may cause the changes to the compressor and expansion valve. 
 
